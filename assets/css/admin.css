@@ -1,0 +1,45 @@
+/* Admin additional styles */
+.text-danger-soft { color: #E74C3C !important; }
+.text-danger-soft:hover { color: #c0392b !important; background: rgba(231,76,60,.08) !important; }
+
+.admin-sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.admin-sidebar::-webkit-scrollbar { width: 4px; }
+.admin-sidebar::-webkit-scrollbar-track { background: transparent; }
+.admin-sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+@media (max-width: 991px) {
+  .admin-sidebar { transform: translateX(-100%); }
+  .admin-sidebar.sidebar-open { transform: translateX(0); }
+  .admin-main { margin-left: 0 !important; }
+}
+
+.admin-table-img {
+  width: 48px; height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--surface2);
+}
+.admin-form-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.admin-form-section h6 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  padding-bottom: .5rem;
+  border-bottom: 1px solid var(--border);
+}
+.color-input-preview {
+  width: 36px; height: 36px;
+  border-radius: 6px;
+  border: 2px solid var(--border);
+  cursor: pointer;
+}
